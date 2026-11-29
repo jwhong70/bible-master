@@ -71535,7 +71535,7 @@
       "sermon_url": null,
       "sermon_audio_url": null,
       "paragraph_count": 1,
-      "verse_count": 10,
+      "verse_count": 11,
       "completed_count": 0,
       "last_read_at": null,
       "verses": [
@@ -71640,7 +71640,18 @@
           "sermon_url": null,
           "text": "그들이 우리에 대하여 스스로 말하기를, 우리가 어떻게 너희 가운데에 들어갔는지와 너희가 어떻게 우상을 버리고 하나님께로 돌아와서,",
           "notes": [
-            "- 회심의 1단계: (9a절)",
+            "- 회심의 1단계: (9a절)"
+          ]
+        },
+        {
+          "id": "new_testament_w37_d3_p1_v9b",
+          "num": "9b",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 1장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "살아 계시고 참되신 하나님을 섬기는지와,",
+          "notes": [
             "- 회심의 2단계: (9b절)"
           ]
         },
