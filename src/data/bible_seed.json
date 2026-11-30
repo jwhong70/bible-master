@@ -176893,7 +176893,7 @@
       "sermon_url": null,
       "sermon_audio_url": null,
       "paragraph_count": 1,
-      "verse_count": 29,
+      "verse_count": 34,
       "completed_count": 0,
       "last_read_at": null,
       "verses": [
@@ -177207,7 +177207,58 @@
           "sermon_url": null,
           "text": "너는 그가 내게 행함 같이 나도 그에게 행하여 그가 행한 대로 그 사람에게 갚겠다 말하지 말지니라.",
           "notes": [
-            "- 갈등(29절): 관계가 깨졌을 때",
+            "- 갈등(29절): 관계가 깨졌을 때"
+          ]
+        },
+        {
+          "id": "wisdom_w43_d4_p1_v30",
+          "num": "30",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 24장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "내가 게으른 자의 밭과 지혜 없는 자의 포도원을 지나며 본즉,",
+          "notes": []
+        },
+        {
+          "id": "wisdom_w43_d4_p1_v31",
+          "num": "31",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 24장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "가시덤불이 그 전부에 퍼졌으며, 그 지면이 거친 풀로 덮였고, 돌담이 무너져 있기로,",
+          "notes": []
+        },
+        {
+          "id": "wisdom_w43_d4_p1_v32",
+          "num": "32",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 24장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "내가 보고 생각이 깊었고, 내가 보고 훈계를 받았노라.",
+          "notes": []
+        },
+        {
+          "id": "wisdom_w43_d4_p1_v33",
+          "num": "33",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 24장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "네가 좀더 자자, 좀더 졸자, 손을 모으고 좀더 누워 있자 하니,",
+          "notes": []
+        },
+        {
+          "id": "wisdom_w43_d4_p1_v34",
+          "num": "34",
+          "paragraph_index": 1,
+          "paragraph_title": "Paragraph 1: 24장",
+          "sermon_title": null,
+          "sermon_url": null,
+          "text": "네 빈궁이 강도 같이 오며, 네 곤핍이 군사 같이 이르리라.",
+          "notes": [
             "- 미련함(30~34절): 게으름"
           ]
         }
